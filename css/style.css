@@ -142,7 +142,7 @@ a.topbar__item:hover span { color: var(--gold); }
   background: linear-gradient(155deg, var(--green-deep) 0%, var(--green-dark) 46%, var(--green) 100%);
   color: #fff;
   overflow: hidden;
-  padding: 96px 0 130px;
+  padding: 96px 0 64px;
 }
 .hero__glow {
   position: absolute; border-radius: 50%;
@@ -608,7 +608,7 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-sm); }
 }
 
 @media (max-width: 860px) {
-  .hero { padding: 72px 0 120px; }
+  .hero { padding: 72px 0 56px; }
   .hero__inner { grid-template-columns: 1fr; gap: 52px; }
   .hero__media { max-width: 460px; margin-inline: auto; width: 100%; }
   .hero__scroll { display: none; }
