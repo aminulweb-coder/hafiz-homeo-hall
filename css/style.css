@@ -72,6 +72,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   letter-spacing: 0.02em;
   font-weight: 600;
 }
+.bn-num {
+  font-family: "Noto Sans Bengali", var(--font-body);
+  font-weight: 600;
+}
 .btn .num { font-weight: 700; font-size: 1.12em; letter-spacing: 0.04em; }
 
 /* ---------- Topbar ---------- */
