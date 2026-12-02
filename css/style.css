@@ -237,16 +237,17 @@ a.topbar__item:hover span { color: var(--gold); }
 .hero__scroll:hover { background: rgba(255, 255, 255, 0.15); }
 
 /* ---------- Trust strip ---------- */
-.strip { background: var(--white); position: relative; z-index: 5; margin-top: -56px; }
-.strip__inner {
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  gap: 14px; padding: 26px;
+.strip { position: relative; z-index: 5; margin-top: -56px; }
+.strip__inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.strip__item {
+  display: flex; align-items: center; gap: 14px;
   background: var(--white);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-md);
   border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
 }
-.strip__item { display: flex; align-items: center; gap: 14px; }
 .strip__item i, .strip__item svg { width: 30px; height: 30px; color: var(--green); flex: 0 0 30px; }
 .strip__item strong { display: block; font-size: 1.02rem; color: var(--green-dark); line-height: 1.4; }
 .strip__item span { font-size: 0.85rem; color: var(--muted); line-height: 1.4; }
