@@ -650,7 +650,7 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-sm); }
   .hero__chip--2 { right: -6px; }
   .hero__chip--3 { left: 4%; }
   .services__grid { grid-template-columns: 1fr; }
-  .strip__inner { grid-template-columns: 1fr; padding: 22px; }
+  .strip__inner { grid-template-columns: 1fr; }
   .gallery__grid { grid-template-columns: 1fr; }
   .about__lists { grid-template-columns: 1fr; }
   .contact__cta { padding: 26px 22px; }
