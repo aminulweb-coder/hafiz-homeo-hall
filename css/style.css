@@ -286,7 +286,7 @@ a.topbar__item:hover span { color: var(--gold); }
   background: var(--green-soft);
   margin-bottom: 18px;
 }
-.s-card__icon i, .s-card__icon svg { width: 27px; height: 27px; color: var(--green); }
+.s-card__icon img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
 .s-card h3 { font-family: var(--font-display); font-size: 1.16rem; color: var(--green-dark); margin-bottom: 8px; }
 .s-card p { font-size: 0.93rem; color: var(--muted); line-height: 1.75; }
 
