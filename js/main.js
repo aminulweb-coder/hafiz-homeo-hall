@@ -59,7 +59,7 @@
   }
 
   /* Active nav link on scroll */
-  var sections = ["home", "services", "doctor", "gallery", "contact"]
+  var sections = ["home", "services", "doctor", "gallery", "reviews", "contact"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   var links = document.querySelectorAll(".nav__link");
@@ -123,5 +123,63 @@
       if (e.key === "ArrowLeft") openLb(current - 1);
       if (e.key === "ArrowRight") openLb(current + 1);
     });
+  }
+  /* Reviews carousel */
+  var revTrack = document.getElementById("reviewsTrack");
+  var revPrev = document.getElementById("revPrev");
+  var revNext = document.getElementById("revNext");
+  var revDots = document.getElementById("reviewsDots");
+  if (revTrack && revPrev && revNext && revDots) {
+    var smoothBehavior = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+
+    function revStep() {
+      var cards = revTrack.querySelectorAll(".r-card");
+      return cards.length > 1
+        ? cards[1].offsetLeft - cards[0].offsetLeft
+        : revTrack.clientWidth;
+    }
+    function revPages() {
+      var max = revTrack.scrollWidth - revTrack.clientWidth;
+      return max <= 0 ? 1 : Math.ceil(max / revStep()) + 1;
+    }
+    function revCurrent() {
+      return Math.round(revTrack.scrollLeft / revStep());
+    }
+    function renderDots() {
+      var count = revPages();
+      var active = Math.min(revCurrent(), count - 1);
+      revDots.innerHTML = "";
+      for (var i = 0; i < count; i++) {
+        var dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = i === active ? "is-active" : "";
+        dot.setAttribute("aria-label", "রিভিউ পেজ " + (i + 1));
+        (function (idx) {
+          dot.addEventListener("click", function () {
+            revTrack.scrollTo({ left: idx * revStep(), behavior: smoothBehavior });
+          });
+        })(i);
+        revDots.appendChild(dot);
+      }
+      var maxScroll = revTrack.scrollWidth - revTrack.clientWidth;
+      revPrev.disabled = revTrack.scrollLeft <= 2;
+      revNext.disabled = revTrack.scrollLeft >= maxScroll - 2;
+    }
+
+    revPrev.addEventListener("click", function () {
+      revTrack.scrollBy({ left: -revStep(), behavior: smoothBehavior });
+    });
+    revNext.addEventListener("click", function () {
+      revTrack.scrollBy({ left: revStep(), behavior: smoothBehavior });
+    });
+
+    var revTimer;
+    revTrack.addEventListener("scroll", function () {
+      clearTimeout(revTimer);
+      revTimer = setTimeout(renderDots, 90);
+    }, { passive: true });
+    window.addEventListener("resize", renderDots);
+    renderDots();
   }
 })();
