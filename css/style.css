@@ -237,7 +237,7 @@ a.topbar__item:hover span { color: var(--gold); }
 .hero__scroll:hover { background: rgba(255, 255, 255, 0.15); }
 
 /* ---------- Trust strip ---------- */
-.strip { position: relative; z-index: 5; margin-top: -56px; padding: 40px 0 30px; }
+.strip { position: relative; z-index: 5; padding: 40px 0 30px; }
 .strip__inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .strip__item {
   display: flex; align-items: center; gap: 14px;
