@@ -666,7 +666,7 @@ a.c-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-sm); }
 /* ---------- Lightbox ---------- */
 .lightbox {
   position: fixed; inset: 0; z-index: 200;
-  background: rgba(4, 22, 15, 0.93);
+  background: rgba(7, 28, 56, 0.93);
   backdrop-filter: blur(8px);
   display: grid; place-items: center;
   opacity: 0; visibility: hidden;
