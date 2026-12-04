@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>হাফিজ হোমিও হল — আপনাকে স্বাগতম</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffef3"/>
+      <stop offset="1" stop-color="#e4efcf"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b2d5c"/>
+      <stop offset="0.5" stop-color="#1565c8"/>
+      <stop offset="1" stop-color="#0b2d5c"/>
+    </linearGradient>
+    <g id="leaf" fill="#4d8c46">
+      <path d="M0 0C8-24 34-32 48-25 43-5 23 9 0 0Z"/>
+      <path d="M0 0C-8-24-34-32-48-25-43-5-23 9 0 0Z" fill="#7cac4b"/>
+    </g>
+    <g id="branch" fill="none" stroke="#67984e" stroke-linecap="round">
+      <path d="M0 150C45 103 34 48 82 0" stroke-width="5"/>
+      <path d="M23 119 4 91M37 91l-2-34M52 62l-25-9M68 33l1-23" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#background)"/>
+  <rect x="14" y="14" width="1252" height="692" rx="34" fill="none" stroke="#7ea45a" stroke-width="5"/>
+  <rect x="28" y="28" width="1224" height="664" rx="27" fill="none" stroke="#d4a24a" stroke-width="2"/>
+
+  <g opacity=".85">
+    <use href="#branch" x="30" y="20"/>
+    <use href="#branch" x="1250" y="20" transform="scale(-1 1) translate(-1280 0)"/>
+    <use href="#branch" x="30" y="700" transform="scale(1 -1) translate(0 -720)"/>
+    <use href="#branch" x="1250" y="700" transform="scale(-1 -1) translate(-1280 -720)"/>
+    <use href="#leaf" x="105" y="80" transform="rotate(-18 105 80)"/>
+    <use href="#leaf" x="1175" y="80" transform="rotate(18 1175 80)"/>
+    <use href="#leaf" x="105" y="640" transform="rotate(18 105 640)"/>
+    <use href="#leaf" x="1175" y="640" transform="rotate(-18 1175 640)"/>
+  </g>
+
+  <rect x="132" y="84" width="1016" height="552" rx="38" fill="#fff" fill-opacity=".72" stroke="#d6c68c" stroke-width="2"/>
+
+  <circle cx="640" cy="175" r="65" fill="#fff" stroke="#2f7548" stroke-width="6"/>
+  <path d="M640 219c-4-34-25-59-55-74 2 34 22 60 55 74Z" fill="#39884e"/>
+  <path d="M640 219c4-34 25-59 55-74-2 34-22 60-55 74Z" fill="#70a94b"/>
+  <path d="M640 216v-80" fill="none" stroke="#245f3b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M640 179c-13-17-27-25-43-28M640 179c13-17 27-25 43-28" fill="none" stroke="#245f3b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="640" cy="218" r="5" fill="#d4a24a"/>
+
+  <text x="640" y="315" text-anchor="middle" fill="#123d2e" font-family="'Noto Sans Bengali','Hind Siliguri',sans-serif" font-size="82" font-weight="700">হাফিজ হোমিও হল</text>
+
+  <path d="M336 345h608l-28 18 28 18H336l28-18Z" fill="url(#ribbon)"/>
+  <text x="640" y="373" text-anchor="middle" fill="#fff8d8" font-family="'Noto Sans Bengali','Hind Siliguri',sans-serif" font-size="34" font-weight="600">এ আপনাকে স্বাগতম</text>
+
+  <text x="640" y="442" text-anchor="middle" fill="#a36d28" font-family="Georgia,serif" font-size="34" font-style="italic">Welcome to</text>
+  <path d="M390 466h500" stroke="#c8a651" stroke-width="2"/>
+  <text x="640" y="515" text-anchor="middle" fill="#153d2d" font-family="Inter,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="3">HAFIZ HOMEO HALL</text>
+  <text x="640" y="550" text-anchor="middle" fill="#52674c" font-family="'Noto Sans Bengali','Hind Siliguri',sans-serif" font-size="23">ডা. মোঃ রেজাউর রহমান চৌধুরী</text>
+</svg>
